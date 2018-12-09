@@ -1,4 +1,5 @@
 Welcome to ECEBORG's wiki!
+We are a Robotics, Electronics and Computer Science association at ECE Paris school of engineering.
 
 # Basic questions
 - **Where is ECEBORG located?**
