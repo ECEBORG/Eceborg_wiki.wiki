@@ -16,4 +16,5 @@ _Begin 3 weeks in advance, 2 worst case_
 	+ What should they bring (computer, USB key, coat...) ?
 	+ What is the minimum level in the field (for training courses...)
 	+ The price
-- Just a **random picture** taken from the Internet **is not an option** for a poster background or publication photo. If your artistic skills are limited, stick with a sober, clean-looking layout and fonts with logos (material design, great inspiration).
+- Just a **random picture** taken from the Internet **is not an option** for a poster background or publication photo. If your artistic skills are limited, stick with a sober, **clean-looking layout** and fonts with logos (material design, great inspiration).
+- And yes, the **name of the association** and possibly partners
