@@ -13,6 +13,6 @@ We are a Robotics, Electronics and Computer Science association at ECE Paris sch
 
 	*Prefer [this Google Calendar link](https://goo.gl/LQjnDU), if you don't have a Google Account, use this [iCal link](https://goo.gl/kTDKq1)*
 
-- **I want to sponsor ECEBORG, how can I get in touch?**
+- **I want to sponsor or contract the expertise of ECEBORG, how can I get in touch?**
 
 	_Just contact us at ![eceborg-bureau](https://user-images.githubusercontent.com/9111357/49700762-4c3cc880-fbe3-11e8-8946-85c0f9b4efac.png) !_
