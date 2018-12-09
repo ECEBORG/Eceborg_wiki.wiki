@@ -1,4 +1,4 @@
-Welcome to the ECEBORG's wiki!
+Welcome to ECEBORG's wiki!
 
 # Basic questions
 - **Where is ECEBORG located?**
