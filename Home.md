@@ -8,3 +8,7 @@ We are a Robotics, Electronics and Computer Science association at ECE Paris sch
 - **Do I have to be a student at ECE Paris to join the association?**
 
 	_No, you are welcome to come and share your projects in our premices. The only condition is to respect the [association charter](association-charter)_
+
+- **How can I get all of ECEBORG's events in my calendar?**
+
+	*Prefer [this Google Calendar link](https://goo.gl/LQjnDU), if you don't have a Google Account, use this [iCal link](https://goo.gl/kTDKq1)*
