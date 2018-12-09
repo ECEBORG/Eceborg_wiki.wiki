@@ -8,7 +8,7 @@ _Begin 3 weeks in advance, 2 worst case_
 - You can publish the event on all of the school's promotion pages **ONCE**. More is not allowed.
 - Create and display the posters at E1, E2 and E3 buildings. For example 6 posters at E1 and E3 and 8 at E2, total 20, A3 format.
 
-## Information on all communication medium
+## Information to be included on all communication medium
 - Subject, **title** and brief description of the event
 - The *day* of the week (**thursday** 12th...), month and exact **time**
 - The **place**, room or meeting point
