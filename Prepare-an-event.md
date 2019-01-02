@@ -18,4 +18,5 @@ _Begin 3 weeks in advance, 2 worst case_
 	+ What is the minimum level in the field (for training courses...)
 	+ The price
 - Just a **random picture** taken from the Internet **is not an option** for a poster background or publication photo. If your artistic skills are limited, stick with a sober, **clean-looking layout** and fonts with logos (material design, great inspiration).
+- **The school logo must always appear on the event posters.**
 - And yes, the **name of the association** and possibly partners
