@@ -15,4 +15,4 @@ We are a Robotics, Electronics and Computer Science association at ECE Paris sch
 
 - **I want to sponsor or contract the expertise of ECEBORG, how can I get in touch?**
 
-	_Just contact us at ![eceborg-bureau](https://user-images.githubusercontent.com/9111357/49700762-4c3cc880-fbe3-11e8-8946-85c0f9b4efac.png) !_
+	_Just contact us at ! eceborg-bureau -at- assos.ece.fr !_
